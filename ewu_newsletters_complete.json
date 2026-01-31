@@ -1,0 +1,531 @@
+{
+  "newsletters": {
+    "source": "https://www.ewubd.edu/newsletters",
+    "last_updated": "2026-01-30",
+    "total_count": 34,
+    "by_year": {
+      "2025": [
+        {
+          "title": "Newsletter Fall 2025",
+          "date": "08 Jan 2026",
+          "semester": "Fall",
+          "year": "2025",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/695/f25/346/695f25346d4a7265053385.png",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/695/f25/219/695f25219ab7a567065288.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2025",
+          "date": "17 Sep 2025",
+          "semester": "Summer",
+          "year": "2025",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/68c/a76/437/68ca76437c7ab909829796.png",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/68c/a76/4c8/68ca764c8f9c1569858401.pdf"
+        },
+        {
+          "title": "Newsletter Spring 2025",
+          "date": "17 Jun 2025",
+          "semester": "Spring",
+          "year": "2025",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/685/131/8b9/6851318b92a8e194024530.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/685/131/7ed/6851317ed7d1e417408269.pdf"
+        }
+      ],
+      "2024": [
+        {
+          "title": "Newsletter Fall 2024",
+          "date": "12 Feb 2025",
+          "semester": "Fall",
+          "year": "2024",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/67a/c45/e66/67ac45e666567882628549.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/67a/c46/65b/67ac4665b97c1649486159.pdf"
+        },
+        {
+          "title": "Newsletter Spring 2024",
+          "date": "21 Oct 2024",
+          "semester": "Spring",
+          "year": "2024",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/671/5f1/392/6715f1392521e334043615.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/671/5f1/458/6715f1458ce5b871508979.pdf"
+        }
+      ],
+      "2023": [
+        {
+          "title": "Newsletter Fall 2023",
+          "date": "21 Jan 2024",
+          "semester": "Fall",
+          "year": "2023",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/65a/ce9/9b3/65ace99b3befe010172615.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/65a/ce9/a56/65ace9a563d8d021698195.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2023",
+          "date": "08 Oct 2023",
+          "semester": "Summer",
+          "year": "2023",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/652/22b/91a/65222b91a595d880890123.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/652/22b/8f8/65222b8f84f85437233233.pdf"
+        },
+        {
+          "title": "Newsletter Spring 2023",
+          "date": "31 May 2023",
+          "semester": "Spring",
+          "year": "2023",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/647/6cb/49b/6476cb49b2758574681723.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/647/6cb/695/6476cb69525f5315012560.pdf"
+        }
+      ],
+      "2022": [
+        {
+          "title": "Newsletter Summer 2022",
+          "date": "29 Sep 2022",
+          "semester": "Summer",
+          "year": "2022",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/633/547/c10/633547c108cf8302014434.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/633/547/cb7/633547cb7d0cf591513128.pdf"
+        },
+        {
+          "title": "Newsletter Spring 2022",
+          "date": "09 May 2022",
+          "semester": "Spring",
+          "year": "2022",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/627/8d0/7ac/6278d07ac30f7354628770.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/627/8d0/885/6278d0885ea32192514852.pdf"
+        }
+      ],
+      "2019": [
+        {
+          "title": "Newsletter Fall 2019",
+          "date": "23 Jan 2020",
+          "semester": "Fall",
+          "year": "2019",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5e2/95f/598/5e295f5987269457241900.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5e2/95f/670/5e295f670baed292479813.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2019",
+          "date": "17 Sep 2019",
+          "semester": "Summer",
+          "year": "2019",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d8/087/b00/5d8087b0003fd275762401.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/33e/67d/5d133e67de4b2505167729.pdf"
+        },
+        {
+          "title": "Newsletter Spring 2019",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2019",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/0ea/5d13400eaa3e3827990754.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/4fd/5d13404fd70ff945851691.pdf"
+        }
+      ],
+      "2018": [
+        {
+          "title": "Newsletter Spring 2018",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2018",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/fbc/5d1342fbc8f91473134754.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/08b/5d134308b55e8555651612.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2018",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2018",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/adc/5d1342adc62b0858569193.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/eb5/5d1342eb58aa8913754607.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2018",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2018",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/c68/5d1342c68c1f2584621950.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/d7c/5d1342d7c55c0773453449.pdf"
+        }
+      ],
+      "2017": [
+        {
+          "title": "Newsletter Spring 2017",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2017",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/bc9/5d1343bc9f4f2768746024.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/cf8/5d1343cf8c8cc542453846.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2017",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2017",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/a10/5d1343a108a05476424095.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/b27/5d1343b27a9cd859037473.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2017",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2017",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/8a6/5d13438a6c0e6636619453.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/94e/5d134394ed0df087485037.pdf"
+        }
+      ],
+      "2016": [
+        {
+          "title": "Newsletter Spring 2016",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2016",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/cfe/5d1340cfe9418650595938.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/341/097/5d134109747c5699240372.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2016",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2016",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/7be/5d13407be0313149048577.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/b9e/5d1340b9e6d00883834951.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2016",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2016",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/545/5d13405454070357159568.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/3c2/5d13473c2ec74539875355.pdf"
+        }
+      ],
+      "2015": [
+        {
+          "title": "Newsletter Spring 2015",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2015",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/51e/5d134651e8ae1686387062.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/624/5d1346624f8db165087906.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2015",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2015",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/41f/5d134641f1c42447686859.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/4f9/5d13464f9b4e5327844178.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2015",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2015",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/2db/5d13462db2ab6091894532.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/3b4/5d13463b4c93c892889936.pdf"
+        }
+      ],
+      "2014": [
+        {
+          "title": "Newsletter Spring 2014",
+          "date": "26 Jun 2019",
+          "semester": "Spring",
+          "year": "2014",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/07a/5d134707a4cbb346935054.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/152/5d13471527e86970820098.pdf"
+        },
+        {
+          "title": "Newsletter Summer 2014",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2014",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/f09/5d1346f092ff0536267673.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/fbe/5d1346fbe54c6048062825.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2014",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2014",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/db7/5d1346db76fa2656758685.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/e9c/5d1346e9c62cf677082092.pdf"
+        }
+      ],
+      "2013": [
+        {
+          "title": "Newsletter Summer 2013",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2013",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/7fd/5d13477fdedb9826028569.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/8e5/5d13478e55f83799695098.pdf"
+        },
+        {
+          "title": "Newsletter Fall 2013",
+          "date": "26 Jun 2019",
+          "semester": "Fall",
+          "year": "2013",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/cfa/5d1346cfa3a8b783378236.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/23c/5d134723cf96c162380416.jpg"
+        }
+      ],
+      "2012": [
+        {
+          "title": "Newsletter Summer 2012",
+          "date": "26 Jun 2019",
+          "semester": "Summer",
+          "year": "2012",
+          "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/51d/5d134751d9f1e110252153.jpg",
+          "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/6d7/5d13476d72c05507265887.pdf"
+        }
+      ]
+    },
+    "all_newsletters": [
+      {
+        "title": "Newsletter Fall 2025",
+        "date": "08 Jan 2026",
+        "semester": "Fall",
+        "year": "2025",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/695/f25/346/695f25346d4a7265053385.png",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/695/f25/219/695f25219ab7a567065288.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2025",
+        "date": "17 Sep 2025",
+        "semester": "Summer",
+        "year": "2025",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/68c/a76/437/68ca76437c7ab909829796.png",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/68c/a76/4c8/68ca764c8f9c1569858401.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2025",
+        "date": "17 Jun 2025",
+        "semester": "Spring",
+        "year": "2025",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/685/131/8b9/6851318b92a8e194024530.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/685/131/7ed/6851317ed7d1e417408269.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2024",
+        "date": "12 Feb 2025",
+        "semester": "Fall",
+        "year": "2024",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/67a/c45/e66/67ac45e666567882628549.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/67a/c46/65b/67ac4665b97c1649486159.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2024",
+        "date": "21 Oct 2024",
+        "semester": "Spring",
+        "year": "2024",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/671/5f1/392/6715f1392521e334043615.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/671/5f1/458/6715f1458ce5b871508979.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2023",
+        "date": "21 Jan 2024",
+        "semester": "Fall",
+        "year": "2023",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/65a/ce9/9b3/65ace99b3befe010172615.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/65a/ce9/a56/65ace9a563d8d021698195.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2023",
+        "date": "08 Oct 2023",
+        "semester": "Summer",
+        "year": "2023",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/652/22b/91a/65222b91a595d880890123.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/652/22b/8f8/65222b8f84f85437233233.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2023",
+        "date": "31 May 2023",
+        "semester": "Spring",
+        "year": "2023",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/647/6cb/49b/6476cb49b2758574681723.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/647/6cb/695/6476cb69525f5315012560.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2022",
+        "date": "29 Sep 2022",
+        "semester": "Summer",
+        "year": "2022",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/633/547/c10/633547c108cf8302014434.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/633/547/cb7/633547cb7d0cf591513128.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2022",
+        "date": "09 May 2022",
+        "semester": "Spring",
+        "year": "2022",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/627/8d0/7ac/6278d07ac30f7354628770.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/627/8d0/885/6278d0885ea32192514852.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2019",
+        "date": "23 Jan 2020",
+        "semester": "Fall",
+        "year": "2019",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5e2/95f/598/5e295f5987269457241900.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5e2/95f/670/5e295f670baed292479813.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2019",
+        "date": "17 Sep 2019",
+        "semester": "Summer",
+        "year": "2019",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d8/087/b00/5d8087b0003fd275762401.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/33e/67d/5d133e67de4b2505167729.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2019",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2019",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/0ea/5d13400eaa3e3827990754.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/4fd/5d13404fd70ff945851691.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2018",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2018",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/fbc/5d1342fbc8f91473134754.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/08b/5d134308b55e8555651612.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2018",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2018",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/adc/5d1342adc62b0858569193.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/eb5/5d1342eb58aa8913754607.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2018",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2018",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/c68/5d1342c68c1f2584621950.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/342/d7c/5d1342d7c55c0773453449.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2017",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2017",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/bc9/5d1343bc9f4f2768746024.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/cf8/5d1343cf8c8cc542453846.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2017",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2017",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/a10/5d1343a108a05476424095.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/b27/5d1343b27a9cd859037473.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2017",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2017",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/8a6/5d13438a6c0e6636619453.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/343/94e/5d134394ed0df087485037.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2016",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2016",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/cfe/5d1340cfe9418650595938.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/341/097/5d134109747c5699240372.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2016",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2016",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/7be/5d13407be0313149048577.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/b9e/5d1340b9e6d00883834951.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2016",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2016",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/340/545/5d13405454070357159568.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/3c2/5d13473c2ec74539875355.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2015",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2015",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/51e/5d134651e8ae1686387062.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/624/5d1346624f8db165087906.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2015",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2015",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/41f/5d134641f1c42447686859.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/4f9/5d13464f9b4e5327844178.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2015",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2015",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/2db/5d13462db2ab6091894532.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/3b4/5d13463b4c93c892889936.pdf"
+      },
+      {
+        "title": "Newsletter Spring 2014",
+        "date": "26 Jun 2019",
+        "semester": "Spring",
+        "year": "2014",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/07a/5d134707a4cbb346935054.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/152/5d13471527e86970820098.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2014",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2014",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/f09/5d1346f092ff0536267673.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/fbe/5d1346fbe54c6048062825.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2014",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2014",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/db7/5d1346db76fa2656758685.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/e9c/5d1346e9c62cf677082092.pdf"
+      },
+      {
+        "title": "Newsletter Summer 2013",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2013",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/7fd/5d13477fdedb9826028569.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/8e5/5d13478e55f83799695098.pdf"
+      },
+      {
+        "title": "Newsletter Fall 2013",
+        "date": "26 Jun 2019",
+        "semester": "Fall",
+        "year": "2013",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/346/cfa/5d1346cfa3a8b783378236.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/23c/5d134723cf96c162380416.jpg"
+      },
+      {
+        "title": "Newsletter Summer 2012",
+        "date": "26 Jun 2019",
+        "semester": "Summer",
+        "year": "2012",
+        "image_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/51d/5d134751d9f1e110252153.jpg",
+        "pdf_url": "https://www.ewubd.edu/storage/app/uploads/public/5d1/347/6d7/5d13476d72c05507265887.pdf"
+      }
+    ]
+  }
+}

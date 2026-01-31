@@ -1,0 +1,150 @@
+{
+  "university": "East West University",
+  "document_title": "Daily Duty Schedule of Proctors",
+  "semester": "Spring 2026",
+  "last_updated": "2026-01-29",
+  "proctor": {
+    "name": "Dr. Anisur Rahman",
+    "designation": "Associate Professor & Proctor",
+    "department": "Department of Computer Science & Engineering",
+    "extension": "256",
+    "room_number": "629",
+    "email": "anis@ewubd.edu"
+  },
+  "daily_schedule": [
+    {
+      "day": "Sunday",
+      "on_duty_proctor": {
+        "name": "Dr. Rasel Hussain",
+        "designation": "Assistant Proctor, Assistant Professor",
+        "department": "Department of Sociology",
+        "office_extension": "313",
+        "room_number": "703"
+      }
+    },
+    {
+      "day": "Monday",
+      "on_duty_proctor": {
+        "name": "Dr. Shawkat Md Aminul Islam",
+        "designation": "Assistant Proctor, Assistant Professor",
+        "department": "Department of Pharmacy",
+        "office_extension": "373",
+        "room_number": "722"
+      }
+    },
+    {
+      "day": "Tuesday",
+      "on_duty_proctor": {
+        "name": "Dr. Salma Akter",
+        "designation": "Assistant Proctor, Associate Professor",
+        "department": "Department of Business Administration",
+        "office_extension": "158",
+        "room_number": "522"
+      }
+    },
+    {
+      "day": "Wednesday",
+      "on_duty_proctor": {
+        "name": "Dr. Farzana Sharmin Pamela Islam",
+        "designation": "Assistant Proctor, Associate Professor",
+        "department": "Department of English",
+        "office_extension": "304",
+        "room_number": "245"
+      }
+    },
+    {
+      "day": "Thursday",
+      "on_duty_proctor": {
+        "name": "Ms. Bushra Humyra Esha",
+        "designation": "Assistant Proctor, Senior Lecturer",
+        "department": "Department of Business Administration",
+        "office_extension": "300",
+        "room_number": "516"
+      }
+    }
+  ],
+  "supporting_staff": [
+    {
+      "name": "Hasibur Rahman",
+      "designation": "Senior Departmental Officer",
+      "office": "Office of Proctor",
+      "extension": "404",
+      "room_number": "362"
+    },
+    {
+      "name": "Md. Rashidul Hasan Khan",
+      "designation": "Assistant Chief, Admin & Logistics (S & HK)",
+      "office": "Admin & Logistics",
+      "extension": "393",
+      "room_number": "264"
+    }
+  ],
+  "contact_information": {
+    "note": "Students, Faculty members and Officials are requested to contact the assigned proctors for any emergency.",
+    "main_proctor_contact": {
+      "name": "Dr. Anisur Rahman",
+      "extension": "256",
+      "room": "629",
+      "email": "anis@ewubd.edu"
+    }
+  },
+  "assistant_proctors": [
+    {
+      "name": "Dr. Rasel Hussain",
+      "department": "Department of Sociology",
+      "duty_day": "Sunday",
+      "extension": "313",
+      "room": "703"
+    },
+    {
+      "name": "Dr. Shawkat Md Aminul Islam",
+      "department": "Department of Pharmacy",
+      "duty_day": "Monday",
+      "extension": "373",
+      "room": "722"
+    },
+    {
+      "name": "Dr. Salma Akter",
+      "department": "Department of Business Administration",
+      "duty_day": "Tuesday",
+      "extension": "158",
+      "room": "522"
+    },
+    {
+      "name": "Dr. Farzana Sharmin Pamela Islam",
+      "department": "Department of English",
+      "duty_day": "Wednesday",
+      "extension": "304",
+      "room": "245"
+    },
+    {
+      "name": "Ms. Bushra Humyra Esha",
+      "department": "Department of Business Administration",
+      "duty_day": "Thursday",
+      "extension": "300",
+      "room": "516"
+    }
+  ],
+  "quick_contact": {
+    "university_main": "09666775577, Ext. - 234",
+    "hotlines": [
+      "+8801755587224",
+      "+8801851933094"
+    ],
+    "emails": [
+      "admissions@ewubd.edu",
+      "info@ewubd.edu"
+    ],
+    "address": "A/2, Jahurul Islam Avenue, Jahurul Islam City, Aftabnagar, Dhaka-1212, Bangladesh"
+  },
+  "working_days": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+  ],
+  "total_assistant_proctors": 5,
+  "total_supporting_staff": 2,
+  "google_drive_link": "https://drive.google.com/drive/folders/1ch4WU7CAC6qdzJzezKhNKI1fRoRSQE2m"
+}

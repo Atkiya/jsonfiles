@@ -1,0 +1,125 @@
+{
+  "board_of_trustees": {
+    "page_url": "https://www.ewubd.edu/board-trustees",
+    "last_updated": "2026-01-30",
+    "chairperson": {
+      "name": "Professor Dr. Mohammed Farashuddin",
+      "title": "Chairperson, Board of Trustees, EWU",
+      "profile_url": "https://www.ewubd.edu/office-employee/professor-dr-mohammed-farashuddin",
+      "education": [
+        "Ph.D Boston University",
+        "MA (Double) Boston University",
+        "MA University of Dhaka"
+      ],
+      "former_positions": [
+        "Founder President & Founder Vice Chancellor",
+        "Chairperson, Department of Economics",
+        "Former Governor, Bangladesh Bank",
+        "Former Member, International Civil Service Commission"
+      ],
+      "address": "A/2, Jahurul Islam Avenue, Jahurul Islam City, Aftabnagar, Dhaka-1212, Bangladesh",
+      "phone": "09666775577"
+    },
+    "members": [
+      {
+        "name": "Mrs. Najma Ahmed",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mrs-najma-ahmed"
+      },
+      {
+        "name": "Mr. Nowshad Shamsul Arefin",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mr-nowshad-shamsul-arefin"
+      },
+      {
+        "name": "Mr. Farooque B. Chaudhury",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mr-farooque-b-chaudhury",
+        "current_position": "President, 99 Realty Company, LLC, Newyork, USA"
+      },
+      {
+        "name": "Dr. Rafiqul Huda Chaudhury",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/dr-rafiqul-huda-chaudhury-2",
+        "current_position": "Honorary Professor in Population Studies, Tribhuvan University, Nepal",
+        "former_positions": [
+          "Former UNFPA/ILO Regional Advisor",
+          "Research Director, Bangladesh Institute of Development Studies"
+        ]
+      },
+      {
+        "name": "Ms. Kona Lasker Haque",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/kona-lasker-haque",
+        "education": "MSc, London School of Economics",
+        "current_position": "Head of Research at ED&F Man, UK",
+        "former_positions": [
+          "Former Senior Commodities Economist at the Economist Intelligence Unit"
+        ]
+      },
+      {
+        "name": "Ms. Fariheen Haque, Pharm.D.",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/fariheen-haque-pharm-d"
+      },
+      {
+        "name": "Dr. Muhammad A. Mannan",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/dr-muhammad-a-mannan",
+        "former_positions": [
+          "Former Director, South East Asia Department, Asian Development Bank Manila, The Philippines"
+        ]
+      },
+      {
+        "name": "Ms. Munize Manzur",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/ms-munize-manzur",
+        "current_position": "Principal, Sunbeams"
+      },
+      {
+        "name": "Mr. Shelley A. Mubdi",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mr-shelley-a-mubdi",
+        "current_position": "99 Realty Co. LLC. 150-24, 86 Avenue, Briarwood N.Y. 11432-3308, USA"
+      },
+      {
+        "name": "Mr. Mansoor Mumin",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mr-mansoor-mumin",
+        "current_position": "Proprietor, B Plastic Industries and Director, Surma Securities Holding Co. Ltd."
+      },
+      {
+        "name": "Mr. Shareq Rahman",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/shareq-rahman"
+      },
+      {
+        "name": "Mrs. Nurun Nahar Rahman",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mrs-nurun-nahar-rahman"
+      },
+      {
+        "name": "Dr. Joy Samad",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/dr-joy-samad",
+        "current_position": "Associate Professor of Social Sciences, American University of Iraq, Sulaimani (AUIS)"
+      },
+      {
+        "name": "Mr. Md. Nasser Shahrear Zahedee",
+        "title": "Member, Board of Trustees, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/mr-md-nasser-shahrear-zahedee",
+        "current_position": "Chairman, Radiant Pharmaceuticals Ltd."
+      },
+      {
+        "name": "Professor Shams Rahman",
+        "title": "Vice Chancellor and Ex-officio Member, EWU",
+        "profile_url": "https://www.ewubd.edu/office-employee/professor-shams-rahman"
+      }
+    ],
+    "statistics": {
+      "total_members": 15,
+      "chairperson_count": 1,
+      "regular_members": 14
+    }
+  }
+}

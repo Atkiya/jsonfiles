@@ -1,0 +1,213 @@
+{
+  "university": "East West University (EWU)",
+  "page_title": "Scholarships & Financial Assistance",
+  "effective_from": "Spring Semester 2025 onwards",
+  "annual_scholarship_budget": {
+    "amount_crores_bdt": 11,
+    "year_awarded_2023_2024": "22,87,61,468 BDT"
+  },
+  "overview": {
+    "percentage_of_earnings_distributed": "9%",
+    "percentage_of_students_benefiting": "20%+",
+    "legal_requirement_private_university_act_2010": {
+      "total_scholarship_requirement": "6%",
+      "freedom_fighter_quota": "3%"
+    }
+  },
+  "scholarship_types": [
+    "Merit Scholarship of Different Categories",
+    "Trustee's Scholarship"
+  ],
+  "financial_assistance_categories": [
+    "General",
+    "Family Concession",
+    "Freedom Fighter's Scholarship",
+    "The Medha Lalon Fund",
+    "Assistance for EWU Employees"
+  ],
+  "merit_scholarships": {
+    "undergraduate_admission_top_scorers": {
+      "minimum_score": "75%",
+      "duration": "Full-year tuition waiver (maximum 1/4 of total credit requirements)",
+      "awards_by_faculty": {
+        "Faculty of Business and Economics": 5,
+        "Faculty of Sciences and Engineering": 4,
+        "Faculty of Liberal Arts and Social Sciences": 2
+      },
+      "continuation_requirements": {
+        "minimum_cgpa": 3.5,
+        "must_abide_by": "University's Code of Conduct"
+      }
+    },
+    "graduate_admission_top_scorers": {
+      "minimum_score": "75%",
+      "mba_program": {
+        "awards": 1,
+        "condition": "At least 20 students must be admitted to the program"
+      },
+      "continuation_requirements": {
+        "minimum_cgpa": 3.5
+      }
+    },
+    "ssc_hsc_a_plus_all_subjects": {
+      "eligibility": "A+ in all subjects (including 4th subject) in most recent SSC & HSC",
+      "scholarship": "100% Tuition Free Merit Scholarship",
+      "duration": "4 years at entry level",
+      "requirements": {
+        "qualify_admission_test": true,
+        "minimum_gpa_per_semester": 3.5,
+        "regular_student": true,
+        "minimum_credits_per_semester": {
+          "default": "3 courses (9 credits)",
+          "b_pharm_llb": "4 courses (12 credits)"
+        }
+      }
+    },
+    "district_scholarship": {
+      "scope": "One awardee per district at a time",
+      "type": "Merit-cum-need basis",
+      "eligibility": {
+        "ssc_hsc_combined": {
+          "minimum_score": 9,
+          "no_score_below": 4.5
+        },
+        "study_break": "Only one year permissible"
+      },
+      "benefits": {
+        "monthly_grant_for_food_lodging": "8,000 BDT",
+        "per_semester_for_books_equipment": "2,000 BDT"
+      },
+      "renewal": {
+        "duration": "Initially one year, renewable annually",
+        "cgpa_requirement": 3.0
+      }
+    },
+    "top_10_percent_students": {
+      "eligibility": {
+        "rank": "Top 10% of each batch of each department",
+        "credits_completed": "At least 1/4 of total credit requirements",
+        "cgpa_admitted_upto_fall_2025": 3.9,
+        "cgpa_admitted_spring_2026_onwards": 3.95
+      },
+      "scholarship": "Full-tuition Merit Scholarship"
+    },
+    "foreign_students": {
+      "scholarship": "50% tuition waiver"
+    }
+  },
+  "undergraduate_programs_credit_requirements": [
+    {
+      "program": "B.Sc. in CSE",
+      "minimum_credits_for_degree": 140,
+      "required_credits_last_year_scholarship": 35,
+      "merit_cgpa_admitted_spring_2026_onwards": "3.95 - 4.00",
+      "deans_list_cgpa_admitted_spring_2026_onwards": "3.85 - 3.94",
+      "medha_lalon_cgpa_admitted_spring_2026_onwards": "3.75 - 3.84"
+    },
+    {
+      "program": "B.Sc. in EEE",
+      "minimum_credits_for_degree": 140,
+      "required_credits_last_year_scholarship": 35
+    },
+    {
+      "program": "B.Pharm",
+      "minimum_credits_for_degree": 158,
+      "required_credits_last_year_scholarship": 39
+    },
+    {
+      "program": "BBA",
+      "minimum_credits_for_degree": 130,
+      "required_credits_last_year_scholarship": 33
+    },
+    {
+      "program": "BA in English",
+      "minimum_credits_for_degree": 130,
+      "required_credits_last_year_scholarship": 33
+    },
+    {
+      "program": "LL.B",
+      "minimum_credits_for_degree": 130,
+      "required_credits_last_year_scholarship": 33
+    }
+  ],
+  "graduate_scholarship_requirements": {
+    "effective_from": "Spring 2024 onwards",
+    "scholarships": [
+      {
+        "bachelor_cgpa": "4.00 out of 4.00",
+        "scholarship_percentage": "100%"
+      },
+      {
+        "bachelor_cgpa": "3.90 - 3.99 out of 4.00",
+        "scholarship_percentage": "75%"
+      },
+      {
+        "bachelor_cgpa": "3.80 - 3.89 out of 4.00",
+        "scholarship_percentage": "50%"
+      }
+    ],
+    "continuation_requirements": {
+      "minimum_cgpa_per_semester": 3.5,
+      "minimum_credits_per_semester": 6
+    }
+  },
+  "graduate_programs": [
+    {
+      "program": "MBA",
+      "minimum_time": "2 years",
+      "minimum_credits": 60
+    },
+    {
+      "program": "EMBA",
+      "minimum_time": "2 years",
+      "minimum_credits": 42
+    },
+    {
+      "program": "MS in CSE",
+      "minimum_time": "1 year",
+      "minimum_credits": 33
+    },
+    {
+      "program": "MS in DSA",
+      "minimum_time": "4 Semesters",
+      "minimum_credits": 40
+    }
+  ],
+  "financial_assistance": {
+    "freedom_fighters_scholarship": {
+      "quota": "3% admission quota reserved",
+      "scholarship": "Up to 100% tuition waiver",
+      "minimum_cgpa": 2.6
+    },
+    "ewu_employees_benefit": {
+      "benefit": "50% tuition fee waiver",
+      "eligibility": "One child of EWU employee"
+    }
+  },
+  "contact_information": {
+    "address": "A/2, Jahurul Islam Avenue, Jahurul Islam City, Aftabnagar, Dhaka-1212, Bangladesh",
+    "phone": "09666775577, Ext. - 234",
+    "hotline": [
+      "+8801755587224",
+      "+8801851933094"
+    ],
+    "email": [
+      "admissions@ewubd.edu",
+      "info@ewubd.edu"
+    ]
+  },
+  "important_links": [
+    {
+      "title": "How to Apply",
+      "url": "https://www.ewubd.edu/how-apply-financial-aids"
+    },
+    {
+      "title": "Important Dates & Deadline",
+      "url": "https://www.ewubd.edu/important-dates-deadline"
+    },
+    {
+      "title": "Forms & Document",
+      "url": "https://www.ewubd.edu/forms-and-document"
+    }
+  ]
+}

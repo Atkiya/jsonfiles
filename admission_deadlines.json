@@ -1,0 +1,177 @@
+{
+  "page_info": {
+    "title": "East West University - Online Admission Form",
+    "url": "admission.ewubd.edu",
+    "extracted_date": "2026-01-17"
+  },
+  "undergraduate_programs": [
+    {
+      "program": "Bachelor of Business Administration (BBA)",
+      "department": "Department of BA",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "BSS in Economics",
+      "department": "Department of Economics",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "BA in English",
+      "department": "Department of English",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "LLB (Hons)",
+      "department": "Department of Law",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "BSS in Sociology",
+      "department": "Department of Sociology",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "BSS in Information Studies",
+      "department": "Department of Information Studies",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "BSS in Population and Public Health Sciences",
+      "department": "Department of Social Relations",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in CSE",
+      "department": "Department of CSE",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in ICE",
+      "department": "Department of CSE",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in EEE",
+      "department": "Department of EEE",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "Bachelor of Pharmacy",
+      "department": "Department of Pharmacy",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in Genetic Engineering and Biotechnology",
+      "department": "Department of Genetic Engineering and Biotechnology",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in Civil Engineering",
+      "department": "Department of Civil Engineering",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. (Hons) in Mathematics",
+      "department": "Department of Mathematical & Physical Sciences",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "B.Sc. in Data Science and Analytics",
+      "department": "Department of Mathematical & Physical Sciences",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    }
+  ],
+  "graduate_programs": [
+    {
+      "program": "Master of Business Administration (MBA)",
+      "department": "MBA and EMBA Program",
+      "application_deadline": "April 15 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "Master of Business Administration, Executive Program (EMBA)",
+      "department": "MBA and EMBA Program",
+      "application_deadline": "April 18 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "Master of Development Studies (MDS)",
+      "department": "Department of Economics",
+      "application_deadline": "April 18 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "MSS in Economics",
+      "department": "Department of Economics",
+      "application_deadline": "April 18 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "MA in English",
+      "department": "Department of English",
+      "application_deadline": "May 11 2026",
+      "admission_test_date": "Tuesday, 12 May 2026 at 05:00 PM"
+    },
+    {
+      "program": "MA in Teaching English to Speakers of Other Languages",
+      "department": "Department of English",
+      "application_deadline": "May 11 2026",
+      "admission_test_date": "Tuesday, 12 May 2026 at 05:00 PM"
+    },
+    {
+      "program": "Master of Population, Reproductive Health, Gender and Development (MPRHGD)",
+      "department": "Department of Social Relations",
+      "application_deadline": "May 10 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "MS in CSE",
+      "department": "Department of CSE",
+      "application_deadline": "May 12 2026",
+      "admission_test_date": "Wednesday, 13 May 2026 at 03:00 PM"
+    },
+    {
+      "program": "MS in Data Science and Analytics",
+      "department": "Department of Mathematical & Physical Sciences",
+      "application_deadline": "April 18 2026",
+      "admission_test_date": "Will be notified later"
+    },
+    {
+      "program": "Post Graduate Diploma in Population, Public Health & Disaster Management (PPDM)",
+      "department": "Department of Social Relations",
+      "application_deadline": "May 10 2026",
+      "admission_test_date": "Will be notified later"
+    }
+  ],
+  "navigation_links": {
+    "home": "index.php?documentid=dashboard.php",
+    "sign_in": "index.php?documentid=signin.php",
+    "admission_eligibility": "index.php?documentid=admissioneligibility.php",
+    "important_dates": "index.php?documentid=importantdates.php",
+    "application_form": "index.php?documentid=available.php",
+    "payment_system": "index.php?documentid=payment-system.php",
+    "application_process_flow": "index.php?documentid=process-flow.php",
+    "instruction_guideline": "index.php?documentid=instruction.php",
+    "contacts": "index.php?documentid=contacts.php"
+  },
+  "summary": {
+    "total_undergraduate_programs": 15,
+    "total_graduate_programs": 10,
+    "semester": "Spring 2026"
+  }
+}

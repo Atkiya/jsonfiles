@@ -1,0 +1,141 @@
+{
+  "academic_council": {
+    "chairperson": {
+      "id": 1,
+      "name": "Professor Dr. Md. Shams-ur Rahman",
+      "role": "Vice Chancellor, East West University"
+    },
+    "members": [
+      {
+        "id": 2,
+        "name": "Professor Dr. Mohammed Farashuddin",
+        "role": "Chairperson, Board of Trustees & Founder Vice Chancellor, East West University"
+      },
+      {
+        "id": 3,
+        "name": "Dr. Rafiqul Huda Chaudhury",
+        "role": "Founder Member, Board of Trustees, East West University"
+      },
+      {
+        "id": 4,
+        "name": "Dr. Muhammad A. Mannan",
+        "role": "Member, Board of Trustees, East West University"
+      },
+      {
+        "id": 5,
+        "name": "Professor Dr. Mohammad Ashik Mosaddik",
+        "role": "Pro-Vice Chancellor, East West University"
+      },
+      {
+        "id": 6,
+        "name": "Professor Dr. Anup Chowdhury",
+        "role": "Dean, Faculty of Business & Economics, East West University"
+      },
+      {
+        "id": 7,
+        "name": "Professor Dr. Ahmed Wasif Reza",
+        "role": "Dean, Faculty of Sciences & Engineering, East West University"
+      },
+      {
+        "id": 8,
+        "name": "Dr. Farzana Akhter",
+        "role": "Dean, Faculty of Liberal Arts & Social Sciences, East West University"
+      },
+      {
+        "id": 9,
+        "name": "Professor Dr. Khairul Alam",
+        "role": "Chairperson, Department of Electrical and Electronic Engineering, East West University"
+      },
+      {
+        "id": 10,
+        "name": "Dr. Anindita Paul",
+        "role": "Chairperson, Department of Mathematical and Physical Sciences, East West University"
+      },
+      {
+        "id": 11,
+        "name": "Professor Dr. Fouzia Mannan",
+        "role": "Chairperson, Department of Sociology, East West University"
+      },
+      {
+        "id": 12,
+        "name": "Professor Dr. Farhana Ferdousi",
+        "role": "Chairperson, Department of Business Administration, East West University"
+      },
+      {
+        "id": 13,
+        "name": "Professor Dr. Md. Amirul Islam",
+        "role": "Chairperson, Department of Pharmacy, East West University"
+      },
+      {
+        "id": 14,
+        "name": "Professor Dr. Dilara Begum",
+        "role": "Chairperson, Department of Information Studies, East West University"
+      },
+      {
+        "id": 15,
+        "name": "Dr. Maheen Islam",
+        "role": "Chairperson, Department of Computer Science & Engineering, East West University"
+      },
+      {
+        "id": 16,
+        "name": "Dr. Iftekharul Huq",
+        "role": "Chairperson, Department of Economics, East West University"
+      },
+      {
+        "id": 17,
+        "name": "Dr. Md. Naimul Haque",
+        "role": "Chairperson, Department of Civil Engineering, East West University"
+      },
+      {
+        "id": 18,
+        "name": "Dr. Akhter Jahan",
+        "role": "Chairperson, Department of English, East West University"
+      },
+      {
+        "id": 19,
+        "name": "Dr. Suraia Nusrin",
+        "role": "Chairperson, Department of GEB, East West University"
+      },
+      {
+        "id": 20,
+        "name": "Dr. Nabaat Tasnima Mahbub",
+        "role": "Chairperson, Department of Law, East West University"
+      },
+      {
+        "id": 21,
+        "name": "Dr. Touhida Tasnima",
+        "role": "Chairperson, Department of Social Relations, East West University"
+      },
+      {
+        "id": 22,
+        "name": "Professor Dr. Md. Mozammel Huq Azad Khan",
+        "role": "Department of Computer Science & Engineering, East West University"
+      },
+      {
+        "id": 23,
+        "name": "Professor Dr. Tanbir Ahmed Chowdhury",
+        "role": "Department of Business Administration, East West University"
+      },
+      {
+        "id": 24,
+        "name": "Professor Dr. Chowdhury Faiz Hossain",
+        "role": "Department of Pharmacy, East West University"
+      },
+      {
+        "id": 25,
+        "name": "Professor Dr. Muhammed Shahriar Haque",
+        "role": "Department of English, East West University"
+      },
+      {
+        "id": 26,
+        "name": "Dr. Bhishmadeb Choudhury",
+        "role": "Former Professor, Department of Bangla, University of Dhaka, Dhaka"
+      },
+      {
+        "id": 27,
+        "name": "Mr. Mashfiqur Rahman",
+        "role": "Member-Secretary, Academic Council & Registrar, East West University"
+      }
+    ]
+  }
+}
